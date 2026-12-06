@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an idea for this project
+labels: [backlog, enhancement]
+type: Feature
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 目的
+      placeholder: 何を実現したいか
+  - type: textarea
+    id: requirements
+    attributes:
+      label: 要件
+      placeholder: |
+        - 実現したい動作
+        - 必要な機能
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: 補足
+      placeholder: 気になる点、制約、参考情報など
+  - type: checkboxes
+    id: implementation-instructions
+    attributes:
+      label: 作業時の指示
+      options:
+        - label: 設計を提示し、承認を得てから進めること
+          required: false
